@@ -16,7 +16,14 @@ The original PLC application was unavailable, making a conventional controller r
 
 Instead, I developed a dedicated STM32-based industrial controller, covering the complete engineering process from system architecture and electronic design to firmware development, manufacturing, machine integration and functional testing.
 
-The system was commissioned in 2022 and remains operational as of 2026, based on subsequent visits and operator feedback.
+## Key Achievements
+
+- Independently designed and implemented a complete replacement industrial control system.
+- Developed three custom PCB designs and a modular architecture with five addressable I/O expansion modules.
+- Implemented a multitasking FreeRTOS application with six dedicated tasks.
+- Restored automatic and manual hydraulic machine operation.
+- Resolved industrial EMI-related communication problems.
+- Commissioned in 2022 and still operational as of 2026, based on operator feedback.
 
 <img width="4032" height="3024" alt="PXL_20220420_201826934 MP" src="https://github.com/user-attachments/assets/ffe6dcd8-d5f9-4625-877d-9cdd1b885f6a" />
 <img width="4032" height="3024" alt="PXL_20220420_201807002 MP" src="https://github.com/user-attachments/assets/63f8b245-4c31-4ffc-b7cc-0727fbaf324f" />
