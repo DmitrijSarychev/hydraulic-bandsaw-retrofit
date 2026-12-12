@@ -18,7 +18,9 @@ Instead, I developed a dedicated STM32-based industrial controller, covering the
 
 The system was commissioned in 2022 and remains operational as of 2026, based on subsequent visits and operator feedback.
 
-<!-- INSERT COMPLETE MACHINE PHOTOGRAPH HERE -->
+<img width="4032" height="3024" alt="PXL_20220420_201826934 MP" src="https://github.com/user-attachments/assets/ffe6dcd8-d5f9-4625-877d-9cdd1b885f6a" />
+<img width="4032" height="3024" alt="PXL_20220420_201807002 MP" src="https://github.com/user-attachments/assets/63f8b245-4c31-4ffc-b7cc-0727fbaf324f" />
+
 
 ## Project at a Glance
 
@@ -114,7 +116,8 @@ Both expansion board types use I2C-based digital I/O expanders and configurable 
 
 This architecture reduces the number of microcontroller GPIO connections required and allows the controller to accommodate different I/O configurations without redesigning the main board.
 
-<!-- INSERT CONTROLLER AND PCB PHOTOGRAPHS HERE -->
+<img width="4032" height="3024" alt="PXL_20220414_065145904 MP" src="https://github.com/user-attachments/assets/0773b737-53c8-475a-a362-a59579f20258" />
+
 
 ## Firmware Architecture
 
