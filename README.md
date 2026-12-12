@@ -46,6 +46,18 @@ Instead, I developed a dedicated STM32-based industrial controller, covering the
 | Actuator control | Relay-controlled hydraulic solenoid valves |
 | User interface | Alphanumeric LCD and three-button interface |
 
+## Project Demonstration
+
+The following videos document the implemented controller and restored machine operation.
+
+### Demonstration 1
+
+[![Watch demonstration 1](https://img.youtube.com/vi/XL4qsPYD3E4/hqdefault.jpg)](https://youtu.be/XL4qsPYD3E4)
+
+### Demonstration 2
+
+[![Watch demonstration 2](https://img.youtube.com/vi/e4XWZ0fWs_M/hqdefault.jpg)](https://youtu.be/e4XWZ0fWs_M)
+
 ## Engineering Objectives
 
 - Restore the functionality of the existing industrial machine.
@@ -218,18 +230,6 @@ The control application was implemented using state-based logic to coordinate th
 A significant portion of development was dedicated to testing machine behavior under different operating conditions.
 
 Testing included normal operation, interrupted sequences, stop conditions, sensor feedback and machine fault scenarios.
-
-## Project Demonstration
-
-The following videos document the implemented controller and restored machine operation.
-
-### Demonstration 1
-
-[![Watch demonstration 1](https://img.youtube.com/vi/XL4qsPYD3E4/hqdefault.jpg)](https://youtu.be/XL4qsPYD3E4)
-
-### Demonstration 2
-
-[![Watch demonstration 2](https://img.youtube.com/vi/e4XWZ0fWs_M/hqdefault.jpg)](https://youtu.be/e4XWZ0fWs_M)
 
 ## Results
 
