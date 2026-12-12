@@ -221,11 +221,15 @@ Testing included normal operation, interrupted sequences, stop conditions, senso
 
 ## Project Demonstration
 
-The following media documents the implemented controller and restored machine operation.
+The following videos document the implemented controller and restored machine operation.
 
-https://youtu.be/XL4qsPYD3E4
+### Demonstration 1
 
-https://youtu.be/e4XWZ0fWs_M
+[![Watch demonstration 1](https://img.youtube.com/vi/XL4qsPYD3E4/hqdefault.jpg)](https://youtu.be/XL4qsPYD3E4)
+
+### Demonstration 2
+
+[![Watch demonstration 2](https://img.youtube.com/vi/e4XWZ0fWs_M/hqdefault.jpg)](https://youtu.be/e4XWZ0fWs_M)
 
 ## Results
 
