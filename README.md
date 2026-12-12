@@ -216,7 +216,9 @@ Testing included normal operation, interrupted sequences, stop conditions, senso
 
 The following media documents the implemented controller and restored machine operation.
 
-<!-- INSERT DEMONSTRATION VIDEO HERE -->
+https://youtu.be/XL4qsPYD3E4
+
+https://youtu.be/e4XWZ0fWs_M
 
 ## Results
 
